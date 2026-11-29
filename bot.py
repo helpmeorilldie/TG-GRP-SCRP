@@ -70,8 +70,8 @@ USE_CUSTOM_EMOJI = os.getenv("USE_CUSTOM_EMOJI", "1") == "1"
 DB_DIR = Path(os.getenv("DB_DIR", "data"))
 SCRAPE_LIMIT = int(os.getenv("SCRAPE_LIMIT", "10000"))
 DAILY_ADD_LIMIT = int(os.getenv("DAILY_ADD_LIMIT", "200"))
-GAP_MIN = float(os.getenv("GAP_MIN", "3.5"))
-GAP_MAX = float(os.getenv("GAP_MAX", "7.0"))
+GAP_MIN = float(os.getenv("GAP_MIN", "50.0"))
+GAP_MAX = float(os.getenv("GAP_MAX", "60.0"))
 
 FREE_SCRAPE_DAY = 100
 FREE_SCANS = 1
